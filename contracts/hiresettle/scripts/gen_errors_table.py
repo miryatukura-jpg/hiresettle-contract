@@ -17,6 +17,8 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+import utils.transport
+import utils.session
 SRC = Path(__file__).resolve().parent.parent / "src"
 ERRORS_RS = SRC / "errors.rs"
 BEGIN = "//! <!-- BEGIN GENERATED ERRORS TABLE -->"
